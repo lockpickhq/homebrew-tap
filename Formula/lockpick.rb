@@ -4,28 +4,28 @@
 class Lockpick < Formula
   desc "Security scanner for AI-built apps: finds, proves and fixes the holes"
   homepage "https://getlockpick.com"
-  version "0.2.0"
+  version "0.3.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/lockpickhq/lockpick-releases/releases/download/v0.2.0/lockpick-aarch64-apple-darwin.tar.gz"
-      sha256 "f05821b3a701918f2f3ccef8491a2c2cde4956de0e29d78ddeb5f2b51b984a25"
+      url "https://github.com/lockpickhq/lockpick-releases/releases/download/v0.3.0/lockpick-aarch64-apple-darwin.tar.gz"
+      sha256 "bc1759241f5c8da83bd9a8f49ec239ce92735c41c4c3b133b4619a4f4b3b8653"
     end
     on_intel do
-      url "https://github.com/lockpickhq/lockpick-releases/releases/download/v0.2.0/lockpick-x86_64-apple-darwin.tar.gz"
-      sha256 "b02752544ed1ee08e645489e43effd8a3192491a69a46b89093f47ca4bb1d02a"
+      url "https://github.com/lockpickhq/lockpick-releases/releases/download/v0.3.0/lockpick-x86_64-apple-darwin.tar.gz"
+      sha256 "67327ff037a50f3e224cbd7334b86e6a0f64b57dfdf59250b3474d89eb58b39b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lockpickhq/lockpick-releases/releases/download/v0.2.0/lockpick-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "6aa9a02bd60220b16464409bfe584ab9c3600822da15e88efead15bb8350c950"
+      url "https://github.com/lockpickhq/lockpick-releases/releases/download/v0.3.0/lockpick-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "c057593ed87bc05e64f6abc90e743c5ba164f298a19145cd05dcdaceedb0566d"
     end
     on_intel do
-      url "https://github.com/lockpickhq/lockpick-releases/releases/download/v0.2.0/lockpick-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8f3f048d0cdf8be53663be4d3ca135422d06f06873c70b7d1bc78c659328fd2f"
+      url "https://github.com/lockpickhq/lockpick-releases/releases/download/v0.3.0/lockpick-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "6db153efbaeaf61a93a87533e76375d04de8fc650f7d728e3c2904f8e972cb94"
     end
   end
 
